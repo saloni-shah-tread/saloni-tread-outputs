@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:37:08.325Z",
+  "generatedAt": "2026-12-11T02:03:57.033Z",
   "rows": [
     {
       "Workflow": "Onboarding",
@@ -356,7 +356,7 @@
       "Workflow": "Exporting",
       "Item": "Bulk PDF Generation",
       "Platform": "Web",
-      "Customers (ACV)": "Cega Freights LLC ($32K), Alexis Trucking | W&J LAZARO INC ($80K), Metropolitan Gravel Company ($45K), Otwell Services ($100K), Zito Trucking ($26K), Fiore & Sons Inc. ($80K), Pineridge, Marex, Trans-Phos Inc. Trucking Company ($60K), Whitaker",
+      "Customers (ACV)": "Cega Freights LLC ($32K), Alexis Trucking | W&J LAZARO INC ($80K), Metropolitan Gravel Company ($45K), Otwell Services ($100K), Zito Trucking ($26K), Fiore & Sons Inc. ($80K), D Crupi & Sons, Inc. ($11K), Pineridge, Marex, Trans-Phos Inc. Trucking Company ($60K), Whitaker",
       "Impact": "Medium",
       "Effort": "Medium",
       "Vibeable?": "TBD",
