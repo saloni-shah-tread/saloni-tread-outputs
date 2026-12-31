@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:48:46.072Z",
+  "generatedAt": "2026-12-31T21:36:16.628Z",
   "rows": [
     {
       "Workflow": "Onboarding",
@@ -139,7 +139,7 @@
       "Impact": "High",
       "Effort": "Medium",
       "Vibeable?": "TBD",
-      "Status": "Paused",
+      "Status": "In Progress",
       "Product Owner": "Jonathan Schatz",
       "Notes": "",
       "PRD Brief Link": "https://linear.app/treadapp/project/rate-visibility-5845605f5648"
